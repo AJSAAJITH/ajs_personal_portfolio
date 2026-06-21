@@ -3,6 +3,26 @@ import { Project } from '@/components/projects/type';
 
 export const projects: Project[] = [
     {
+        id: '11',
+        title: 'SnapMarket - Real-Time Buyer-Seller Marketplace Chat',
+        description:
+            'Developed a full-stack production-ready peer-to-peer marketplace application featuring highly stable real-time communication. Implemented an interactive messaging framework leveraging Laravel Reverb and Laravel Echo to enable seamless instant chat between buyers and sellers. Designed a high-performance modern user interface using Next.js, Inertia.js React, and TypeScript, optimized with shadcn/ui and Sonner notifications. Configured dual-layer hybrid network routing deployed on Railway Cloud to handle secure public WebSocket connections alongside decoupled internal server architecture, ensuring zero SSL certificate verification overhead and high availability.',
+        tags: [
+            "Laravel",
+            "Inertia.js",
+            "React",
+            "TypeScript",
+            "Laravel Reverb",
+            "PostgreSQL",
+            "Neon",
+            "Tailwind CSS",
+            "Shadcn UI"
+        ],
+        image: '/assets/projects/Snap-Market.png', // 👈 ඔයා කලින් generate කරගත්තු image එක මේ නමින් assets වලට දාන්න මල්ලි
+        github: 'https://github.com/AJSAAJITH/SnapMartketPlase.git',
+        live: 'https://snapmart.up.railway.app/',
+    },
+    {
         id: '10',
         title: 'Derana Landscapping',
         description:
